@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Matches the Flutter splash screen immediately on launch -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.5"
+                android:centerY="0.5"
+                android:gradientRadius="360dp"
+                android:startColor="@color/splash_center"
+                android:centerColor="@color/splash_background"
+                android:endColor="@color/splash_edge" />
+        </shape>
+    </item>
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/splash_badge" />
+    </item>
+</layer-list>

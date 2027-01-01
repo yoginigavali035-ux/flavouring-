@@ -1,0 +1,15 @@
+{
+  "appName": "Trimcare Wellness",
+  "shortName": "Trimcare",
+  "applicationId": "com.acczite.trimcare",
+  "organizations": ["*trimcare wellness*"],
+  "privacyPolicyUrl": "https://acczite.in/privacy-policy",
+  "accountDeletionUrl": "https://acczite.in/account-deletion",
+  "supportEmail": "support@bizunite.in",
+  "colors": {
+    "primary": "#3A6914",
+    "accent": "#5A961B",
+    "staff": "#0F766E",
+    "iconBackground": "#FFFFFF"
+  }
+}

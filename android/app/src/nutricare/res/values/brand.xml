@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tool/brand.dart from brands/nutricare/brand.json. Do not edit. -->
+<resources>
+    <string name="app_name">Nutricare Clinic</string>
+    <string name="privacy_policy_url" translatable="false">https://acczite.in/privacy-policy</string>
+    <string name="support_email" translatable="false">support@bizunite.in</string>
+    <color name="brand_primary">#014024</color>
+    <color name="splash_center">#4A7020</color>
+    <color name="splash_background">#2E4615</color>
+    <color name="splash_edge">#1E2D10</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="notification_accent">#014024</color>
+</resources>

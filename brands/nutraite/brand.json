@@ -1,0 +1,14 @@
+{
+  "appName": "Nutraite",
+  "shortName": "Nutraite",
+  "applicationId": "com.acczite.nutraite",
+  "organizations": [],
+  "privacyPolicyUrl": "https://acczite.in/privacy-policy",
+  "accountDeletionUrl": "https://acczite.in/account-deletion",
+  "supportEmail": "support@bizunite.in",
+  "colors": {
+    "primary": "#0B3B5A",
+    "accent": "#F28C28",
+    "staff": "#1D6FA5"
+  }
+}

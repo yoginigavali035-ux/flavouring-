@@ -1,0 +1,3 @@
+-keep class androidx.health.connect.client.** { *; }
+-keep class androidx.health.platform.client.** { *; }
+-keep class com.acczite.nutraite.** { *; }

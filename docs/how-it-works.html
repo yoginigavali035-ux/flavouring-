@@ -1,0 +1,47 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>How Nutraite works</title><style>
+*{box-sizing:border-box}body{margin:0;width:1600px;background:#fff;color:#1a1a19;font:20px/1.4 "Segoe UI",Arial,sans-serif;padding:48px 56px}
+h1{font-size:46px;line-height:1.1;margin:0 0 6px}h2{font-size:28px;margin:44px 0 16px}p{margin:0}
+.sub{font-size:22px;color:#444}
+.one{background:#ffe600;padding:20px 28px;text-align:center;margin-top:28px}.one b{font-size:28px;display:block}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.ar{text-align:center;font-size:19px;padding:10px 0;color:#333}.ar i{font-style:normal;font-size:26px;display:block;line-height:1}
+.c{background:#eeeeea;padding:20px 22px}.c b{font-size:22px}
+.b{display:flex;gap:18px;align-items:center}.b img{width:84px;height:84px;background:#fff;object-fit:contain}
+code{font:17px Consolas,monospace}
+.mid{border:3px solid #1a1a19;padding:16px 24px;text-align:center}
+.s{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.s div{background:#eeeeea;padding:18px 20px}.s b{display:block;font-size:21px;margin-bottom:6px}
+.n{display:inline-block;background:#1a1a19;color:#fff;width:34px;height:34px;line-height:34px;text-align:center;border-radius:50%;font-weight:700;margin-bottom:8px}
+.f{display:grid;grid-template-columns:1fr 60px 1fr 60px 1.25fr 60px 1fr;align-items:center}.f>div{background:#eeeeea;padding:18px;min-height:136px}.f>span{text-align:center;font-size:32px}.f .q{background:#ffe600}
+.no{margin-top:12px;font-size:19px}
+</style></head><body>
+<h1>One Nutraite project, a separate app for each organization</h1>
+<p class="sub">Fix or add a feature once. Rebuild, and every organization's app gets it.</p>
+<div class="one"><b>Shared app code</b>Member, trainer, reception and admin screens. No organization's name is written in it.</div>
+<div class="ar"><i>↓</i>each build adds one organization's folder</div>
+<div class="g">
+<div class="c b"><img src="../brands/nutraite/play/app-icon-512.png"><p><b>Nutraite</b><br><code>brands/nutraite</code></p></div>
+<div class="c b"><img src="../brands/nutricare/play/app-icon-512.png"><p><b>Nutricare Clinic</b><br><code>brands/nutricare</code></p></div>
+<div class="c b"><img src="../brands/trimcare/play/app-icon-512.png"><p><b>Trimcare Wellness</b><br><code>brands/trimcare</code></p></div></div>
+<div class="ar"><i>↓</i>name, logo, icon, splash, colours, package, allowed organization</div>
+<div class="mid"><b>Build tool</b> &nbsp; <code>dart run tool/brand.dart aab trimcare</code> &nbsp; stops if the branding is wrong or missing</div>
+<div class="ar"><i>↓</i>one signed file per organization</div>
+<div class="g">
+<div class="c"><b>Play Store app 1</b><br><code>com.acczite.nutraite</code></div>
+<div class="c"><b>Play Store app 2</b><br><code>com.acczite.nutricare</code></div>
+<div class="c"><b>Play Store app 3</b><br><code>com.acczite.trimcare</code></div></div>
+<div class="ar"><i>↓</i>every app talks to the same server</div>
+<div class="mid"><b>Acczite server</b> &nbsp; <code>api.acczite.in</code></div>
+<h2>What the developer does for each organization</h2>
+<div class="s">
+<div><span class="n">1</span><b>Create the folder</b>Run the <code>new</code> command with the app name and package.</div>
+<div><span class="n">2</span><b>Add the branding</b>Put in the logo. Set colours and organization name in <code>brand.json</code>.</div>
+<div><span class="n">3</span><b>Add Firebase</b>Add its Firebase file so notifications arrive when the app is closed.</div>
+<div><span class="n">4</span><b>Test on a phone</b>Build with <code>apk</code>. Check login and every role.</div>
+<div><span class="n">5</span><b>Add the upload key</b>Create it once for a new app. Keep a backup.</div>
+<div><span class="n">6</span><b>Raise the version</b>Increase the number after + in <code>pubspec.yaml</code>.</div>
+<div><span class="n">7</span><b>Build for Play</b>Run <code>aab</code>. The file appears in <code>dist/</code>.</div>
+<div><span class="n">8</span><b>Upload</b>Use that organization's own listing in Play Console.</div></div>
+<h2>What happens when someone opens the Trimcare app</h2>
+<div class="f"><div><b>Splash</b><br>Trimcare logo and colours</div><span>→</span><div><b>Login</b><br>The server finds the person's accounts</div><span>→</span><div class="q"><b>Is it a Trimcare Wellness account?</b><br>The app checks the organization name</div><span>→</span><div><b>Yes: dashboard</b><br>Member, trainer, reception or admin</div></div>
+<p class="no"><b>No:</b> login stops with "No Trimcare Wellness account found".</p>
+</body></html>

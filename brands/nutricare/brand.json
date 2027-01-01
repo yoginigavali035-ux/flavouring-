@@ -1,0 +1,18 @@
+{
+  "appName": "Nutricare Clinic",
+  "shortName": "Nutricare",
+  "applicationId": "com.acczite.nutricare",
+  "organizations": [],
+  "privacyPolicyUrl": "https://acczite.in/privacy-policy",
+  "accountDeletionUrl": "https://acczite.in/account-deletion",
+  "supportEmail": "support@bizunite.in",
+  "colors": {
+    "primary": "#014024",
+    "accent": "#76BE44",
+    "staff": "#0D9488",
+    "splashCenter": "#4A7020",
+    "splashMid": "#2E4615",
+    "splashEdge": "#1E2D10",
+    "iconBackground": "#FFFFFF"
+  }
+}

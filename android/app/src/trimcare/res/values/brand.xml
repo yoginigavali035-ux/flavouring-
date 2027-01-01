@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tool/brand.dart from brands/trimcare/brand.json. Do not edit. -->
+<resources>
+    <string name="app_name">Trimcare Wellness</string>
+    <string name="privacy_policy_url" translatable="false">https://acczite.in/privacy-policy</string>
+    <string name="support_email" translatable="false">support@bizunite.in</string>
+    <color name="brand_primary">#3A6914</color>
+    <color name="splash_center">#569C1E</color>
+    <color name="splash_background">#3A6914</color>
+    <color name="splash_edge">#233F0C</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="notification_accent">#3A6914</color>
+</resources>

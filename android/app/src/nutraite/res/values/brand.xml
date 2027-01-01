@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tool/brand.dart from brands/nutraite/brand.json. Do not edit. -->
+<resources>
+    <string name="app_name">Nutraite</string>
+    <string name="privacy_policy_url" translatable="false">https://acczite.in/privacy-policy</string>
+    <string name="support_email" translatable="false">support@bizunite.in</string>
+    <color name="brand_primary">#0B3B5A</color>
+    <color name="splash_center">#125F91</color>
+    <color name="splash_background">#0B3B5A</color>
+    <color name="splash_edge">#072336</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="notification_accent">#0B3B5A</color>
+</resources>

@@ -1,0 +1,8 @@
+# Google Play upload key for one brand. Copy this file to
+#   android/keys/<brand id>.properties     (ignored by git)
+# and fill it in. storeFile is relative to the android folder, or a full path.
+# android/key.properties, if present, is used for every brand without its own.
+storeFile=keys/<brand id>.jks
+storePassword=<keystore password>
+keyAlias=<alias>
+keyPassword=<key password>

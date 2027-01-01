@@ -1,0 +1,49 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Green Leaf Clinic",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [
+        "--flavor",
+        "greenleaf",
+        "--dart-define-from-file=brands/greenleaf/defines.json"
+      ]
+    },
+    {
+      "name": "Nutraite",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [
+        "--flavor",
+        "nutraite",
+        "--dart-define-from-file=brands/nutraite/defines.json"
+      ]
+    },
+    {
+      "name": "Nutricare Clinic",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [
+        "--flavor",
+        "nutricare",
+        "--dart-define-from-file=brands/nutricare/defines.json"
+      ]
+    },
+    {
+      "name": "Trimcare Wellness",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [
+        "--flavor",
+        "trimcare",
+        "--dart-define-from-file=brands/trimcare/defines.json"
+      ]
+    }
+  ]
+}
